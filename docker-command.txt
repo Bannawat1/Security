@@ -1,0 +1,34 @@
+docker -v  แสดงเวอร์ชันของ docker
+
+docker run hello world
+
+docker ps  แสดงตัวที่รัน
+
+doker --all     แสดงลิสต์container ทั้งหมดออกมา
+
+docker run  busybox ls ไป list folder ออกมา
+
+docker stop  image id สั่งให้หยุดการทำงานอันนั้น
+
+docker create 
+
+docker rm   
+
+docker run nginx
+
+docker exec -it (id) sh
+
+docker exec -it (id) bash
+
+
+docker pull wordpress
+docker pull mysql:5.7
+docker pull phpmyadmin/phpmyadmin
+
+
+***Create network
+
+
+
+**Join network
+-- network (ชื่อ net) เชื่อมเน็ต
